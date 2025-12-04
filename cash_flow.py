@@ -121,8 +121,9 @@ def build_cash_flows(params: Params, price: float = None, cost_mat: float = None
     # Utilidad operativa antes de impuestos (EBIT)
     ebit = revenues - total_prod_costs - depreciation
 
-    # Impuesto a la renta (solo si EBIT > 0)
-    taxes = np.where(ebit > 0, ebit * params.tax_rate, 0.0)
+    # Impuesto a la renta (se calcula siempre, incluso si EBIT es negativo)
+    # Si EBIT < 0, el impuesto es negativo (beneficio tributario)
+    taxes = ebit * params.tax_rate
 
     # Utilidad operativa después de impuestos
     net_op_income = ebit - taxes
