@@ -1,0 +1,73 @@
+================================================================================
+REPORTE DE SIMULACIÓN MONTE CARLO - CASO SMC SAC
+Fecha: 2025-12-04 16:50:13
+================================================================================
+
+1. PARÁMETROS DE LA SIMULACIÓN
+--------------------------------------------------------------------------------
+Número de iteraciones: 10,000
+Tasa de descuento (WACC): 10.0%
+
+Distribuciones Triangulares:
+  • Precio (US$/TM):              Tri(700, 800, 900)
+  • Costo Variable Total (US$/TM): Tri(300, 320, 340)
+  • Factor Producción:            Tri(0.9, 1.0, 1.05)
+
+2. ESTADÍSTICAS DEL VAN
+--------------------------------------------------------------------------------
+Media:                     $   3,363,001.20
+Desviación Estándar:       $   3,459,682.43
+Mediana:                   $   3,303,637.65
+Mínimo:                    $  -7,027,827.12
+Máximo:                    $  14,513,976.61
+
+Percentiles:
+  Percentil 5%:            $  -2,290,764.57
+  Percentil 25%:           $     903,309.86
+  Percentil 50% (Mediana): $   3,303,637.65
+  Percentil 75%:           $   5,789,768.39
+  Percentil 95%:           $   9,205,826.25
+
+3. ANÁLISIS DE PROBABILIDADES
+--------------------------------------------------------------------------------
+P(VAN ≥ 0):                         82.39%
+P(VAN < 0):                         17.61%
+
+4. MÉTRICAS DE RIESGO
+--------------------------------------------------------------------------------
+Rango Intercuartil (P75-P25): $4,886,458.53
+Coeficiente de Variación:      102.87%
+Pérdida Máxima Probable (P5):  $-2,290,764.57
+
+5. ANÁLISIS Y CONCLUSIONES
+================================================================================
+
+5.1. ¿El proyecto es atractivo bajo incertidumbre?
+--------------------------------------------------------------------------------
+SÍ. El proyecto presenta un VAN medio positivo de $3.36M
+con una probabilidad de 82.4% de generar valor. Estos
+indicadores demuestran que el proyecto es financieramente atractivo
+incluso considerando la incertidumbre en las variables críticas.
+
+5.2. ¿Qué tan probable es destruir valor?
+--------------------------------------------------------------------------------
+La probabilidad de obtener VAN negativo es de 17.6%.
+En el escenario del percentil 5%, el VAN alcanzaría $-2.29M,
+representando una pérdida controlada y manejable. El riesgo de destruir
+valor es BAJO, ya que existe menos del 20% de probabilidad de VAN negativo.
+
+5.3. ¿Se justificaría llevar adelante la inversión?
+--------------------------------------------------------------------------------
+SÍ SE JUSTIFICA. El proyecto cumple con los criterios de inversión:
+  • VAN esperado positivo: $3.36M
+  • Alta probabilidad de éxito: 82.4%
+  • Riesgo controlado: P(VAN < 0) = 17.6%
+  • Pérdida máxima aceptable: $-2.29M (P5)
+
+Se recomienda proceder con la inversión, implementando estrategias de
+mitigación de riesgo como: cobertura de precios, optimización de costos,
+y monitoreo continuo de variables críticas.
+
+================================================================================
+FIN DEL REPORTE
+================================================================================
