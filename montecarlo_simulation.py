@@ -14,8 +14,8 @@ from typing import Dict, Any
 
 def run_monte_carlo_simulation(
     n_simulations: int = 10000,
-    price_params: tuple = (700, 800, 900),  # (min, mode, max)
-    cost_params: tuple = (300, 320, 340),   # (min, mode, max)
+    price_params: tuple = (480, 800, 960),  # (min, mode, max)
+    cost_params: tuple = (288, 320, 352),   # (min, mode, max)
     prod_params: tuple = (0.90, 1.00, 1.05),  # (min, mode, max)
     random_seed: int = None
 ) -> Dict[str, Any]:
@@ -341,10 +341,10 @@ def main():
     # Configuración de la simulación
     N_SIMULATIONS = 10000  # Usar 10,000 para mayor precisión
 
-    # Parámetros de distribuciones triangulares
-    PRICE_PARAMS = (700, 800, 900)      # US$/TM
-    COST_PARAMS = (300, 320, 340)       # US$/TM
-    PROD_PARAMS = (0.90, 1.00, 1.05)    # Factor multiplicador
+    # Parámetros de distribuciones triangulares (actualizado con nuevos escenarios)
+    PRICE_PARAMS = (480, 800, 960)      # US$/TM (Pesimista, Esperado, Optimista)
+    COST_PARAMS = (288, 320, 352)       # US$/TM (Optimista, Esperado, Pesimista)
+    PROD_PARAMS = (0.90, 1.00, 1.05)    # Factor multiplicador (180K/200K/210K TM)
 
     # Ejecutar simulación
     results = run_monte_carlo_simulation(
